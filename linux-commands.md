@@ -1,3 +1,4 @@
+
 # Linux Commands Practice
 
 ## File Commands
@@ -42,3 +43,7 @@ ls       list files
 -m       comma-separated
 -1       one item per line
 
+
+cat
+tac
+grep
