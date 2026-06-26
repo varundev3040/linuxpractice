@@ -1,0 +1,9 @@
+Script started on 2026-06-24 16:53:13-05:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="102" LINES="51"]
+[?2004h]0;varun@easy: /mnt/c/Users/varun/Desktop/linuxpractice[01;32mvarun@easy[00m:[01;34m/mnt/c/Users/varun/Desktop/linuxpractice[00m$ ls 
+[?2004l[0m[34;42mdocs[0m       [01;32mmyfiles[0m    [34;42mpictures[0m      [01;32mproject.txt[0m   [01;32mtodo.txt[0m
+[34;42mdownloads[0m  [01;32mnotes.txt[0m  [01;32mpractice.txt[0m  [01;32msession1.log[0m  [34;42mvideos[0m
+[?2004h]0;varun@easy: /mnt/c/Users/varun/Desktop/linuxpractice[01;32mvarun@easy[00m:[01;34m/mnt/c/Users/varun/Desktop/linuxpractice[00m$ cd ..
+[?2004l[?2004h]0;varun@easy: /mnt/c/Users/varun/Desktop[01;32mvarun@easy[00m:[01;34m/mnt/c/Users/varun/Desktop[00m$ exit
+[?2004lexit
+
+Script done on 2026-06-24 16:53:28-05:00 [COMMAND_EXIT_CODE="0"]
